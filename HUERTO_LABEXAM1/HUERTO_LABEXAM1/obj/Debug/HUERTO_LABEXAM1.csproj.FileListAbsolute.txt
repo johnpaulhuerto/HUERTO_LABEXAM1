@@ -1,0 +1,9 @@
+C:\Users\win\source\repos\HUERTO_LABEXAM1\HUERTO_LABEXAM1\obj\Debug\HUERTO_LABEXAM1.csproj.AssemblyReference.cache
+C:\Users\win\source\repos\HUERTO_LABEXAM1\HUERTO_LABEXAM1\obj\Debug\HUERTO_LABEXAM1.Properties.Resources.resources
+C:\Users\win\source\repos\HUERTO_LABEXAM1\HUERTO_LABEXAM1\obj\Debug\HUERTO_LABEXAM1.csproj.GenerateResource.cache
+C:\Users\win\source\repos\HUERTO_LABEXAM1\HUERTO_LABEXAM1\obj\Debug\HUERTO_LABEXAM1.csproj.CoreCompileInputs.cache
+C:\Users\win\source\repos\HUERTO_LABEXAM1\HUERTO_LABEXAM1\bin\Debug\HUERTO_LABEXAM1.exe.config
+C:\Users\win\source\repos\HUERTO_LABEXAM1\HUERTO_LABEXAM1\bin\Debug\HUERTO_LABEXAM1.exe
+C:\Users\win\source\repos\HUERTO_LABEXAM1\HUERTO_LABEXAM1\bin\Debug\HUERTO_LABEXAM1.pdb
+C:\Users\win\source\repos\HUERTO_LABEXAM1\HUERTO_LABEXAM1\obj\Debug\HUERTO_LABEXAM1.exe
+C:\Users\win\source\repos\HUERTO_LABEXAM1\HUERTO_LABEXAM1\obj\Debug\HUERTO_LABEXAM1.pdb
